@@ -1,0 +1,146 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Group B Legends</title>
+    <style>
+        /* ===== Base Styles ===== */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: 
+                linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
+                url("https://img.carswp.com/audi/quattro/pictures_audi_quattro_1983_1_b.jpg") 
+                center/cover no-repeat;
+            color: #eee;
+            margin: 0;
+            padding: 0;
+            background-attachment: fixed;
+        }
+
+        header {
+            text-align: center;
+            padding: 100px 20px 60px;
+            color: #fff;
+            text-shadow: 2px 2px 8px #000;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+
+        /* ===== Content Sections ===== */
+        .intro, .racers {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.65);
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(255,255,255,0.1);
+        }
+
+        .intro h2, .racers h2 {
+            text-align: center;
+            color: #f4c542;
+            text-shadow: 1px 1px 5px #000;
+        }
+
+        .racers {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+
+        /* ===== Racer Cards ===== */
+        .racer-card {
+            background: rgba(20, 20, 20, 0.85);
+            border-radius: 8px;
+            padding: 20px;
+            width: 260px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(255,255,255,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .racer-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(255,255,255,0.3);
+        }
+
+        .racer-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 700px) {
+            .racers {
+                flex-direction: column;
+                align-items: center;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Group B Rally Legends</h1>
+        <p>The most thrilling era in rally history (1982–1986)</p>
+    </header>
+
+    <section class="intro">
+        <h2>About Group B</h2>
+        <p>
+            Group B was a category of rally racing introduced by the FIA in 1982. Known for its
+            incredibly powerful cars and daring drivers, it pushed the limits of speed and safety.
+            Though short-lived, Group B remains legendary for its innovation and intensity.
+        </p>
+    </section>
+
+    <section class="racers">
+        <h2>Top Racers</h2>
+
+        <div class="racer-card">
+            <img src="https://www.hall-of-fame-sport.de/fileadmin/_processed_/c/d/csm_roehrl_walter_steckbrief_image_df79222b43.jpg" alt="Walter Röhrl">
+            <h3>Walter Röhrl</h3>
+            <p>Known for his precision and calm under pressure, Röhrl mastered cars like the Audi Quattro and Lancia 037.</p>
+        </div>
+
+        <div class="racer-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkVqFQaozbyGyWxjwZm63DyxaT5l6aDvGqSg&s" alt="Henri Toivonen">
+            <h3>Henri Toivonen</h3>
+            <p>A Finnish prodigy known for his fearless speed. His tragic accident in 1986 marked the end of the Group B era.</p>
+        </div>
+
+        <div class="racer-card">
+            <img src="https://static.wixstatic.com/media/9c5fc3_be9f4b4466b74204a6ccd58d95e885a6~mv2.jpg/v1/fill/w_720,h_480,al_c,lg_1,q_80,enc_avif,quality_auto/9c5fc3_be9f4b4466b74204a6ccd58d95e885a6~mv2.jpg" alt="Michèle Mouton">
+            <h3>Michèle Mouton</h3>
+            <p>The only woman to win a World Rally Championship event — a true icon behind the wheel of the Audi Quattro.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Group B Legends | Designed for Django Demo</p>
+    </footer>
+</body>
+</html>
